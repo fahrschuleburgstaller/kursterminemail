@@ -126,7 +126,9 @@
     var nw = Object.keys(wochen).length;
     var einheit = (KURSE[kurs] || KURSE.B).einheit;
     var z1 = (nw === 1 ? "1 Woche" : nw + " Wochen") + ", " + tage.length + " " + (tage.length === 1 ? einheit[0] : einheit[1]);
-    return [z1, verbinde(bereiche(tage)), "jeweils von " + eintrag.zeit];
+    var out = [z1, verbinde(bereiche(tage))];
+    if (eintrag.zeit) out.push("jeweils von " + eintrag.zeit);
+    return out;
   }
 
   // Passenden Kurs in der Liste finden. Ohne Jahr: nächster Termin ab heute-60 Tage.
