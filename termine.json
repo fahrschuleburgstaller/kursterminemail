@@ -1,0 +1,15 @@
+{
+  "_hinweis": "BEISPIELDATEN – werden durch Annas Terminliste ersetzt. Aufbau: Standort > Kurs (B oder AM) > Liste. termine: einzelne Tage oder Bereiche 'TT.MM.-TT.MM.'.",
+  "Ried": {
+    "B": [
+      { "beginn": "14.12.2026", "termine": ["14.12.-18.12.", "21.12.-23.12."], "zeit": "17:30 – 21:00 Uhr" },
+      { "beginn": "11.01.2027", "termine": ["11.01.-15.01.", "18.01.-20.01."], "zeit": "17:30 – 21:00 Uhr" }
+    ],
+    "AM": [
+      { "beginn": "28.12.2026", "termine": ["28.12.-30.12.", "04.01."], "zeit": "17:30 – 21:00 Uhr" }
+    ]
+  },
+  "Schärding": { "B": [], "AM": [] },
+  "Andorf": { "B": [], "AM": [] },
+  "Altheim": { "B": [], "AM": [] }
+}

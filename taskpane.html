@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kurstermine</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <script src="kurstermine.js"></script>
+  <script src="taskpane.js"></script>
+  <link rel="stylesheet" href="taskpane.css">
+</head>
+<body>
+  <main>
+    <h1>Kurstermine</h1>
+
+    <label>Standort
+      <select id="standort"></select>
+    </label>
+    <label>Kurs
+      <select id="kurs"></select>
+    </label>
+    <label>Kursbeginn
+      <select id="beginn"></select>
+    </label>
+
+    <section id="vorschau" aria-live="polite"></section>
+
+    <button id="einsetzen" type="button">In Mail einsetzen</button>
+
+    <label class="check">
+      <input type="checkbox" id="auto" checked>
+      Automatisch einsetzen, wenn sich der Betreff ändert
+    </label>
+
+    <p id="meldung" role="status"></p>
+  </main>
+</body>
+</html>
